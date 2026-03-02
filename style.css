@@ -33,3 +33,22 @@ border:6px solid #222;
 border-radius:10px;
 box-shadow:0 0 20px black;
 }
+
+#btnLanzar{
+display:none;
+width:90%;
+max-width:300px;
+margin:10px auto;
+padding:15px;
+font-size:20px;
+background:#2ecc71;
+color:white;
+border:none;
+border-radius:10px;
+}
+
+@media (max-width:600px){
+#btnLanzar{
+display:block;
+}
+}
