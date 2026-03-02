@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+/* background:linear-gradient(#2c3e50,#000); */
+background: url("./img/fondo_black.jpg") no-repeat;
+background-position: center;
+background-size: cover;
+background-attachment: fixed;
+object-fit: cover;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+font-family:Arial;
+color:white;
+}
+
+.contenedor{
+text-align:center;
+}
+
+h1{
+    font-size: 20px;
+}
+
+canvas{
+background:#d68b3c; /* color madera cancha */
+border:6px solid #222;
+border-radius:10px;
+box-shadow:0 0 20px black;
+}
